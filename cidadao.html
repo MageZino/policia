@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informações ao Cidadão - Polícia Rodoviária MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+  <header>
+    <img src="assets/img/Gemini_Generated_Image_vr24hivr24hivr24-removebg-preview.png" alt="Logo PMMG" class="logo">
+    <h1>Informações ao Cidadão</h1>
+  </header>
+
+  <main>
+    <div class="carousel">
+      <div class="slide active">
+        <img src="assets/img/dicas.png" alt="Dicas de direção segura">
+        <div class="texto">
+          <h2>Dicas de Segurança</h2>
+          <p>Respeite os limites de velocidade, mantenha distância segura e jamais dirija sob efeito de álcool. Pequenas atitudes salvam vidas.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/img/direitos.png" alt="Direitos e deveres">
+        <div class="texto">
+          <h2>Direitos e Deveres</h2>
+          <p>Todo motorista tem direitos e deveres no trânsito. A PRv orienta sobre as leis e incentiva a responsabilidade nas rodovias.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/img/informacoes.png" alt="Serviços ao cidadão">
+        <div class="texto">
+          <h2>Serviços ao Cidadão</h2>
+          <p>A PRv disponibiliza informações sobre bloqueios, eventos e condições de tráfego para garantir viagens mais seguras e planejadas.</p>
+        </div>
+      </div>
+
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <button class="voltar" onclick="navigateTo('index.html')">⬅ Voltar à Página Principal</button>
+  </main>
+
+  <footer>
+    <p>© 2025 Polícia Rodoviária de Minas Gerais - Projeto Escolar</p>
+  </footer>
+
+  <div class="transition"></div>
+  <script src="script.js"></script>
+</body>
+</html>

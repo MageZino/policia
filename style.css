@@ -1,0 +1,216 @@
+:root {
+  --azul: #002B5C;
+  --dourado: #CBA135;
+  --bege: #F2E1A1;
+  --branco: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--branco);
+  background: url('assets/img/Gemini_Generated_Image_125ykv125ykv125y.png') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-x: hidden;
+}
+
+/* === Transições === */
+.fade-in {
+  animation: fadeIn 1s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* === Transição com logo e barra === */
+.transition {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: var(--azul);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+
+.transition.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Logo da transição */
+.transition img {
+  width: 120px;
+  animation: fadeLogo 0.8s ease forwards;
+}
+
+@keyframes fadeLogo {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Barra de carregamento */
+.loading-bar {
+  width: 200px;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+
+.loading-bar::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 0%;
+  height: 100%;
+  background: var(--dourado);
+  animation: loadBar 0.6s ease forwards;
+}
+
+@keyframes loadBar {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+
+/* === Header === */
+header {
+  background: rgba(0, 43, 92, 0.85);
+  text-align: center;
+  padding: 1.5rem;
+}
+header h1 {
+  color: var(--dourado);
+  text-shadow: 2px 2px 5px #000;
+}
+.logo {
+  width: 80px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* === Menu Principal === */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 3rem 1rem;
+}
+.menu-item {
+  background: rgba(0, 43, 92, 0.85);
+  border: 2px solid var(--dourado);
+  padding: 2rem;
+  border-radius: 20px;
+  width: 280px;
+  text-align: center;
+  transition: 0.4s;
+  cursor: pointer;
+}
+.menu-item:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px var(--dourado);
+}
+
+/* === Carrossel === */
+.carousel {
+  position: relative;
+  max-width: 850px;
+  margin: 3rem auto;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.slide {
+  display: none;
+  text-align: center;
+  background: rgba(0, 43, 92, 0.8);
+  padding: 1.5rem;
+  border: 2px solid var(--dourado);
+}
+.slide.active {
+  display: block;
+  animation: fadeSlide 0.8s ease;
+}
+.slide img {
+  width: 100%;
+  border-radius: 15px;
+}
+.texto {
+  margin-top: 1rem;
+}
+.texto h2 {
+  color: var(--dourado);
+  margin-bottom: 0.5rem;
+}
+.texto p {
+  color: var(--bege);
+  font-size: 1.1rem;
+}
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--dourado);
+  color: var(--azul);
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.prev:hover, .next:hover {
+  background: var(--bege);
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* === Botão Voltar === */
+.voltar {
+  display: block;
+  margin: 2rem auto;
+  background: var(--dourado);
+  color: var(--azul);
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.voltar:hover {
+  transform: scale(1.1);
+  background: var(--bege);
+}
+
+/* === Rodapé === */
+footer {
+  background: rgba(0, 43, 92, 0.9);
+  text-align: center;
+  padding: 1rem;
+  color: var(--bege);
+  width: 100%;
+}
+

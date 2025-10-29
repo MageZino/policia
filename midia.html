@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mídia e Imprensa - Polícia Rodoviária MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+  <header>
+    <img src="assets/img/Gemini_Generated_Image_vr24hivr24hivr24-removebg-preview.png" alt="Logo PMMG" class="logo">
+    <h1>Mídia e Imprensa</h1>
+  </header>
+
+  <main>
+    <div class="carousel">
+      <div class="slide active">
+        <img src="assets/img/campanhas.png" alt="Campanhas educativas">
+        <div class="texto">
+          <h2>Campanhas Educativas</h2>
+          <p>A PRv promove campanhas de conscientização sobre segurança no trânsito, com foco em reduzir acidentes e salvar vidas.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/img/projetos.png" alt="Projetos sociais">
+        <div class="texto">
+          <h2>Ações Sociais</h2>
+          <p>Os policiais rodoviários participam de projetos sociais e ações comunitárias, reforçando o vínculo com a população mineira.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/img/midias.png" alt="Divulgação na mídia">
+        <div class="texto">
+          <h2>Na Mídia</h2>
+          <p>A presença da PRv é constante nos meios de comunicação, destacando boas práticas, operações e conquistas da corporação.</p>
+        </div>
+      </div>
+
+      <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <button class="voltar" onclick="navigateTo('index.html')">⬅ Voltar à Página Principal</button>
+  </main>
+
+  <footer>
+    <p>© 2025 Polícia Rodoviária de Minas Gerais - Projeto Escolar</p>
+  </footer>
+
+  <div class="transition"></div>
+  <script src="script.js"></script>
+</body>
+</html>
